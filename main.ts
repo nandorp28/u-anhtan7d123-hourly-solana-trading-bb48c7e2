@@ -5,7 +5,7 @@
 // sign-flipped / time-reversed / block-bootstrapped copies of it were
 // capitulation dips: a 14-bar simple RSI under ~27, bought at 24% of
 // equity, at most three at once, sold when RSI recovers past 56, on a
-// +3% take-profit, a -4% stop, or after nine bars. Momentum,
+// +4% take-profit, a -4% stop, or after nine bars. Momentum,
 // breakout and z-score sleeves all lost money on the same transforms,
 // so the bot sits in cash between washouts instead of chasing.
 //
@@ -23,7 +23,7 @@ import { createInterface } from "node:readline";
 const RSI_PERIOD = 14;
 const BUY_RSI = 26.5;
 const SELL_RSI = 56;
-const TAKE_PROFIT = 0.03;
+const TAKE_PROFIT = 0.04;
 const STOP_LOSS = -0.04;
 const MAX_HOLD_BARS = 9;
 const MAX_POSITIONS = 3;

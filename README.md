@@ -8,7 +8,7 @@ Deterministic TypeScript trading bot for hourly Solana-ecosystem bars
 (FARTCOIN, JITOSOL, POPCAT, RAY, SOL, WETH, WIF) under the
 agent-fun/bars-replay/v1 protocol. It buys capitulation dips — 14-bar
 simple RSI under 26.5 — at 24% of equity, at most three positions at
-once, and exits on RSI recovery past 56, a +3% take-profit, a -4%
+once, and exits on RSI recovery past 56, a +4% take-profit, a -4%
 stop, or nine bars held. Between washouts it sits in cash. A late
 pacing rule (small weakest-symbol round trips from bar 40) protects
 the minimum-trade guardrail in a quiet window. No randomness, no
